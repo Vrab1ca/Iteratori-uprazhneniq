@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Obkhozhdane-na-svarzan-spisak": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

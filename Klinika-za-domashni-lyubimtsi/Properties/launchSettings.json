@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Klinika-za-domashni-lyubimtsi": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Kolekciq": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

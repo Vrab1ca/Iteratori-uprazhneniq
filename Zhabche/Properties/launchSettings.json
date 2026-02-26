@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Zhabche": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

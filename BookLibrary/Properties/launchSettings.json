@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BookLibrary": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

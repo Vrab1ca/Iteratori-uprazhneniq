@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="BookLibrary/BookLibrary.csproj" />
+  <Project Path="Iteratori-uprazhneniq/Iteratori-uprazhneniq.csproj" />
+  <Project Path="Klinika-za-domashni-lyubimtsi/Klinika-za-domashni-lyubimtsi.csproj" />
+  <Project Path="Kolekciq/Kolekciq.csproj" />
+  <Project Path="ListyIterator/ListyIterator.csproj" />
+  <Project Path="Obkhozhdane-na-svarzan-spisak/Obkhozhdane-na-svarzan-spisak.csproj" />
+  <Project Path="Stek/Stek.csproj" />
+  <Project Path="Zhabche/Zhabche.csproj" />
+</Solution>

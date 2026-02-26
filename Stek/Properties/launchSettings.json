@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Stek": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Iteratori-uprazhneniq": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
